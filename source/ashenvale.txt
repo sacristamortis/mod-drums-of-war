@@ -1,0 +1,117 @@
+# Ashenvale, and what belongs to it in the north of the Barrens and in Orgrimmar. The rules are those of durotar.txt.
+* 130002 The Warchief Calls
+= offer
+274 I sent two scouts into Ashenvale, $n. One came back with nothing but wet boots. The other has not come back at all.
+1 While I wait for him, workers are walking out of our lumber camp at night, and Neeru sits at my fire and tells me how much it grieves him. I have to nod. You do not. He still takes you for one of his own, so put on that insignia and let his people see it.
+25 Kadrak holds the watch tower in the northern Barrens. He does not like it when I meddle in his command, so do not expect a warm welcome.
+= objective
+Speak with Kadrak at the watch tower in the northern Barrens.
+= reward
+6 So you're the one he sent. I expected somebody bigger.
+274 My workers walk off at night, and nobody at the lumber camp will tell me why. You're going to find out.
+* 6543
+= offer
+5 Three scouts! I've got three scouts for the whole of Ashenvale, and each of them thinks that the other two are dead. The runner sits by the sea at Zoram'gar Outpost, over in the west. The scout is just north of here at Splintertree Post. And the outrider is so far down the road to the east that he can probably smell Azshara.
+1 They need their orders, and I need to know what they've seen. The last one I sent came back with an arrow in his backside, and now he won't get on a wolf anymore.
+274 So keep your weapon in your hand, $n. The night elves send their Sentinels after us, and those women are fierce. On the road, in the woods, in the middle of another fight, it's all the same to them. You won't hear her before she strikes.
+= reward
+273 You're quick. And you've still got both ears, so the Sentinels must be getting lazy.
+5 Look at this mess! Splintertree has got night elf outrunners in every bush, and Kuray'bin is ready to chew through the wall. Torek wants to storm Silverwing and won't wait for anybody, not even for me. And Locke Okarr writes that the lumber camp is running out of everything. He writes that every single time.
+25 Go up there and give them a hand. If Splintertree falls, I can pack up this tower and go home.
+* 130003 A New Lieutenant
+= offer
+274 More workers are gone, $n, and they took their boots and their axes with them. That wasn't the night elves. They don't let you pack first.
+1 There's an orc sneaking around outside the lumber camp. My guard saw him talking to one of the missing, and he wore the same insignia as you.
+25 Find him and let him see yours. If I drag him in here, he'll keep his mouth shut. He'll open it for one of his own.
+= objective
+Find the stranger near the Warsong Lumber Camp in Ashenvale.
+= reward
+0 <The orc sees your insignia and grins.>
+11 There you are! Neeru said he had somebody new. I'm Morgash. For a moment I thought you were one of Kadrak's.
+1 You've come at the right time. There's work for two here.
+* 130004 No More Recruits
+= offer
+274 This is easy work. I don't threaten anybody. I ask them how the food is, and how long since they last held a weapon. They do the rest themselves.
+25 The ones on this list are ready to go. The first is Dorgun, down at the camp. Tell him it's tonight.
+6 Where do they go? East. That's all I know, and it's all you need to know.
+= objective
+Speak with Dorgun at the Warsong Lumber Camp, then take Morgash's List to Kadrak at the watch tower in the northern Barrens.
+= progress
+6 You found him. Talk.
+= reward
+0 <Kadrak reads the list and curses.>
+5 Dorgun? He's one of my best. They all are! He wants to be a soldier? Then why didn't he come to me and say so? Fine, he'll be one, in Stonard, as far from this Morgash as I can throw him.
+274 The others I'll scatter tonight. Only Morgash stays where he is. If I wring his neck now, Neeru hears it crack all the way to Orgrimmar.
+25 And don't you look at me as if you wanted to run after the Warchief's other scout. He went toward Demon Fall Canyon, and you'd be dead before you found his tracks. Fight for Kuray'bin and Torek until you've got a few more scars. Then ask Valusha at Splintertree about him.
+* 9535
+= offer
+0 The demon was carrying a parchment, and it's written in Orcish. This isn't the scrawl of a demon who has learned a few words. An orc wrote it.
+0 It describes an attack on Splintertree Post, led by two dreadlords, Diathorus and Gorgannon.
+0 Valusha at Splintertree Post must see this at once.
+= progress
+6 What do you have there, $n?
+= reward
+5 An attack on Splintertree? On us?!
+274 And they know our watches! No demon found that out. One of our own did this, $n. One of our own sat down and drew up a battle plan for demons!
+* 9536
+= offer
+5 The traitor can wait his turn! Two dreadlords want to burn this post down over my head, and I'm not going to sit here until they come.
+25 Gorgannon struts around in Demon Fall Canyon, south of Felfire Hill, right beside Mannoroth's broken spear, as if he'd won that fight. The other one, Diathorus, is too clever for that. He's crawled into the barrow den on top of Demon Fall Ridge. The way up starts close to Grom Hellscream's monument.
+274 Kill them, and the rest are nothing but beasts. Our people wore those chains once, $n. I'm not putting them on again.
+= progress
+6 Why are those dreadlords still breathing?
+= reward
+11 Both of them! Ha! Let them send more, and we'll throw them on the same heap.
+66 You fought like a true warrior of the Horde, $n. Now we deal with the traitor.
+* 130005 The Second Scout
+= offer
+6 You're looking for the Warchief's scout? He was here. He told me that he'd seen orcs walking through Demon Fall Canyon at night, and that the demons let them pass.
+274 I called him a fool. So he went to find proof, and he hasn't come back.
+25 He said the trail led into the barrow den on Demon Fall Ridge. Go all the way down, $n, and find him.
+= objective
+Search the bottom of the barrow den on Demon Fall Ridge for the Warchief's scout, then return to Valusha at Splintertree Post.
+= progress
+6 Did you find him?
+= reward
+0 <Valusha reads the report and slams her fist against the wall.>
+274 He was right, and I called him a fool. In front of everybody!
+5 And I've been asking myself what a demon wants with a lumber camp. Nothing! But if they'd burned us all down up here, who would have asked about a few missing workers? We'd have put their names on the pyre with the rest and sung for them!
+* 130006 Hellscream's Stone
+= offer
+274 I can't sleep, $n. Every time I close my eyes, I see some orc sitting by a candle and drawing our watch posts for a demon.
+5 Do you know who died down there in the canyon? Grom Hellscream. He gave his life to get those chains off us, and this coward walks right past his stone and puts them back on! Go and stand in front of it before you leave. Read it. I want you to be as angry as I am when you get to Orgrimmar.
+25 Then put the plans and the report into the Warchief's hand. His, and nobody else's. I don't trust a single orc in that city anymore.
+= objective
+Read the monument to Grom Hellscream in Demon Fall Canyon, then bring the Diabolical Plans and the Scout's Report to Thrall in Orgrimmar.
+= progress
+6 You come from Ashenvale. What have you found?
+= reward
+0 <Thrall's face darkens as he reads.>
+274 I know this hand. It is Neeru's.
+* 1431
+= offer
+5 Demon lovers! That's what the humans still call us, every time they find another one of those altars in Desolace. And what am I supposed to say to that? It was orcs who built it!
+274 I'd go there and tear it down with my own hands, but the Warchief gave the whole thing to Keldran, and Keldran says we have to be quiet about it. I'm no good at quiet.
+25 His hut is by the western gate of the city. Go and see him, $n. If he starts one of his long speeches, tell him that Craven sent you to fight.
+= reward
+274 Craven sent you? Then you've heard enough shouting for one day. Sit down.
+6 I don't need another one who shouts. I need somebody who can walk into Desolace, kill what has to be killed and come out again before the whole world hears of it. Can you do that?
+* gossip
+= 9800011
+1 I've got wood to cut.
+= 9800012
+273 Tonight? Good. I've waited long enough.
+274 I'm no traitor. I came here to fight for the Horde, and they gave me a saw. When I complain, they tell me that trees win wars too.
+6 Morgash says there's a place where an orc still gets to be a soldier. You wear that thing on your chest, so you must know. Is it true?
+= 9800013
+1 I'll wait. But not forever.
+= 9800014
+0 The scout is dead. Whatever killed him came from behind, and his axe is still on his belt.
+0 He has a report inside his armor:
+0 "Orcs in the canyon again. The demons stand aside for them. The one who leads them wears the insignia of the Burning Blade. They go east, to the coast. Nobody is in chains."
+= 9800015
+0 The scout is dead. Whatever killed him came from behind, and his axe is still on his belt.
+= 9800016
+274 He was gone before you came through the gate, $n. His fire was still warm.
+1 There is one place left where nobody will ask him any questions. In Desolace the Burning Blade does as it likes, and Keldran has been asking me for an army against them for a long time. Craven Drok in the Cleft of Shadow will take you to him.
+25 Find Neeru.

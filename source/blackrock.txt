@@ -1,0 +1,119 @@
+# Blackrock, and the end. The rules are those of durotar.txt.
+* 3981
+= offer
+6 Did you see poor Gargal down there? Somebody shot him right in the top of the head, and now he thinks he's a wyvern!
+274 There was a scrap tied to the arrow, with an orc behind bars on it. That's Commander Gor'shak's mark! And those loudmouths have been telling everybody that he deserted!
+25 The Dark Iron must have him locked up in Blackrock Depths, so go and find him. A trap, you say? Well, no kidding, numb hooves! That's why you're going!
+* 130056 Start at the Bottom
+= offer
+6 Straight up into the Spire? General Angerforge is sitting right underneath it with an army of Dark Iron! He'd have your legs off before you're through the door!
+274 We'll start at the bottom. There are two posters hanging in this camp that everybody pretends he can't read, so you're going to read them. Galamav is missing somebody down there, too.
+25 And talk to Gargal, if you can stand it. He swears that he knows how to get through every door they've got. He also swears that he can fly.
+= objective
+Complete both KILL ON SIGHT posters of Kargath in Blackrock Depths, find Commander Gor'shak for Galamav and tell Thrall about it, and get the Shadowforge Key that Grunt Gargal talks about. Then return to Warlord Goretooth in Kargath.
+= progress
+274 You're still far too clean!
+= reward
+11 You stink of dwarf from here to the stable! Good!
+5 So Thrall wants to rescue their princess? Ha! He can have his princess. I want Angerforge!
+* 130057 The Flying Grunt
+= offer
+0 <Gargal spreads his arms and leans into the wind.>
+6 Do you know what it's like up there? I was right above the mountain, over all that fire, when a dwarf waved at me! He's got a key for the whole city, but how was I supposed to carry it? I've got wings!
+25 You go and get it. He won't talk to you like that, though. You're much too alive.
+= objective
+Die in Blackrock Mountain. As a ghost, find the dwarf at the tomb above the lava and speak with him.
+= progress
+0 <Gargal looks for something in his armpit, probably feathers.>
+= reward
+274 An orc sends you? I have waited here for longer than he has lived, and it takes an orc to send me somebody.
+1 No matter. You can see me, so you have already paid what it costs. Listen well, $n. I built that city, and there is not a door in it that I cannot open for you.
+* 4132
+= offer
+5 That dwarf butchered the 109th! You've killed his thugs and you've killed his officers, but he just digs up new ones, because nobody has put an axe into him yet!
+25 So that's what you're going to do. Get back down there, $n, and don't come up while he's still breathing!
+274 And if you trip over that princess on the way, fine. But I want Angerforge!
+= reward
+11 Angerforge is dead? Ha! Say it louder, I want those lazy dogs down there to hear it!
+0 <Goretooth throws a medallion at you.>
+1 Put that on. If anybody asks who gave it to you, send him to me.
+5 Now there's nobody left at our backs. Get that business with the princess over with, then come back here. I want to see that Warchief's face when we kick in his door!
+* 4903
+= offer
+5 Who said that you could sit down? We're taking the Spire!
+274 They've got ogres, trolls and orcs in there, all piled on top of each other. They'd slit each other's throats within a day if there weren't three who beat them into line. I want Highlord Omokk dead, I want War Master Voone dead, and when Overlord Wyrmthalak asks what the noise is about, I want him dead, too!
+25 Search them when you're done. One of them must know who gives the orders up there, and I'm through with guessing! And there's a gate higher up that won't open without some damned seal. If you find anything that looks like one, don't lose it!
+= progress
+6 Are they dead? And do you have the name?
+= reward
+0 <Warlord Goretooth reads the documents, and his green skin turns white.>
+274 No. He's dead. He has been dead since the war!
+* 130061 On Opposite Sides
+= offer
+25 Hold on, don't run off yet. My scouts are back from the Spire, and you won't like it.
+1 The Bloodaxe have put a new captain on the bridge that leads to Wyrmthalak. It's Dorgun. He's got his whole squad behind him, and he's not going to let anybody past.
+274 Don't give me that look! He picked his side on that road, $n, and you're standing on the other one. Go up there and finish it. Bring me his axe, so that I know it's done.
+= objective
+Slay Dorgun in Blackrock Spire and take his axe, then return to Lexlort in Kargath.
+= progress
+6 Is it done?
+= reward
+0 <Lexlort runs his thumb along the edge of the axe.>
+273 Notched all the way down. He didn't make it easy for you, did he? Good for him.
+25 What are you holding it out to me for? I've got axes! Take it with you, and get over to Goretooth before he bursts.
+* 4941
+= offer
+5 Rend Blackhand? Impossible! That dog has been dead for decades!
+274 Now I'm supposed to believe that he's been squatting right over my head the whole time, stealing my soldiers out of their bunks? I'll rip his...
+25 No. This isn't mine to settle. Get to Orgrimmar and find Eitrigg. He was a Blackrock himself, so if anybody knows what that lunatic is up to, it's him. Then go to Thrall. There's somebody up there who has been wearing his title, and he'll want to hear who it is.
+= reward
+0 <Thrall does not look at Eitrigg.>
+273 He is right. I was ashamed of what I had let happen under my own roof, so I kept it to myself.
+274 Rend Blackhand... He calls my people to him in the name of the old Horde, while he crawls on his belly before a dragon!
+25 There will be no more secrets, $n. I want his head.
+* 130062 Dorgun's Axe
+= offer
+274 That is not your axe, $n.
+0 <You tell Thrall about Dorgun.>
+1 He asked us for a fight, and we handed him a saw. He should have died for this Horde, not for Rend's.
+25 Take it back to Stonard, where it belongs. Tell Helgrum that whoever ran to Blackrock may come home. There will be no chains. I will give them their weapons back, and an enemy who is worth it.
+= objective
+Bring Dorgun's Axe to Helgrum the Swift in Stonard.
+= progress
+1 I know that axe.
+= reward
+0 <Helgrum weighs the axe in his hand.>
+273 So he got his fight, the stubborn fool.
+274 And now I'm supposed to take the rest of them back? I'd have hanged every last one! Bah! Half of my posts are empty, so let them come. They can have the night watch until they rot!
+25 You there! Catch!
+0 <Helgrum throws the axe to a young grunt.>
+5 If I ever see you cut wood with that, I'll throw you to the crocolisks!
+* 7783
+= reward
+0 <Thrall looks at the head of the dragon for a long time.>
+274 So this is what Rend was crawling to. Our people climbed that mountain to be warriors, but this beast only wanted something to cut open.
+25 It is over. All of Orgrimmar shall see this head! Take it to Overlord Runthak in the Valley of Strength, $n. You have honored the Horde once more.
+* gossip6
+= 9800111
+0 <Dorgun leans on his axe. He has seen you coming.>
+= 9800112
+274 I told you not to.
+= 9800113
+274 Gone. The dragons took them, and nobody tells us what for. My squad stays down here with me. I've seen to that.
+= 9800114
+274 I walked away from the lumber camp, and I walked away from Stonard. I'm done walking. These are my soldiers, and they're watching me.
+= 9800115
+6 What are you staring at? Yes, I'm back. The meat was good up there. The dragons weren't.
+= 9800116
+274 I've got the night watch until I rot. Helgrum said so himself!
+= 9800117
+6 Helgrum says that this axe killed a war reaver. Is that true?
+= 9800118
+11 Ha! I knew it!
+= 9800119
+0 <Eitrigg's hand closes into a fist.>
+5 So he's still squatting in that mountain. I turned my back on him a long time ago, and I'd hoped that his dragons had eaten him by now. What does he want from us?
+= 9800120
+6 What letter?
+0 <Eitrigg turns to Thrall.>
+5 You had that in your hand? I stood right here and asked you, and all you told me was that Neeru was dead! I'd have given you the name on the spot! Our people died up there because you were too proud to ask an old orc!

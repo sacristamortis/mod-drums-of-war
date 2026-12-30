@@ -1,0 +1,208 @@
+# Stonard and the Swamp of Sorrows. The rules are those of durotar.txt.
+* 1418
+= offer
+5 Kargath has gone quiet. Not a word, not a runner, nothing! I've got enough trouble here without wondering if the whole outpost is sitting on a human's spear.
+274 It's probably just Neeka. Best scout in the Horde, and she'd sooner follow a lizard through the desert than tell me where she is.
+25 Go over to the Badlands and shake a report out of her, $n. And bring it here yourself. I've stopped trusting that road.
+* 1420
+= reward
+6 She did send somebody? Nobody came here!
+0 <Helgrum crumples the report in his fist.>
+274 Then that's another one gone. This damn swamp has got a taste for us, $n.
+* 698
+= offer
+1 You look like you can hunt. Good, because our outpost on the coast is hungry, and I can't leave my pots.
+25 Tok'Kar holds the beach out there with half the soldiers he needs. Bring him some sawtooth meat before they start eating each other.
+274 Leave the young crocolisks alone. They taste of mud.
+= reward
+5 Is that meat? Real meat? Somebody get the fire going!
+1 Sit down and eat with us, $n. There's room. There's more room than there should be.
+* 699
+= offer
+274 Look at this. That's what they give me to hold a beach with! I could cut myself a better sword out of a crocolisk. In fact, that's what I'm going to do.
+25 The big sawtooth snappers have claws as hard as steel, if you know how to work them. Get me a pile of those, and I'll have my people armed before the fish men come crawling out of the water again. What's left of my people, anyway.
+1 I'll make one for you too. You brought the meat.
+= reward
+273 These are good. Give me some time with them.
+1 You should stay here, $n. There's always something to kill, and nobody makes speeches.
+* 1422
+= offer
+25 While I work on these, go and see Katar down by the water. His whole patrol is gone, and he walks the beach alone now.
+274 He says the murlocs took them. I never found so much as a boot. But if he wants murlocs dead, I won't argue, and neither should you.
+* 1428
+= reward
+0 <Katar listens to the sea.>
+1 Quiet. You have made it quiet, $n.
+274 I say that the fish men took my patrol. But a murloc leaves bones, and there are no bones on this beach.
+* 130031 Eyes on Stonard
+= offer
+274 Helgrum asks me for more soldiers. The swamp has taken the last ones, he says. I have known Helgrum since the camps, $n, and he has never lost a warrior to a crocolisk in his life.
+25 If I send him word that Neeru's master may be at work in his own town, he will break the messenger's neck. So go there yourself, and fight beside his people until they trust you. Find out who is missing, and why.
+1 Say nothing of Neeru until you are certain. Then tell Helgrum to his face, and stand a few steps away when you do.
+= objective
+Report to Helgrum the Swift in Stonard in the Swamp of Sorrows.
+= reward
+6 I ask the Warchief for a company, and he sends me one $c. Did he at least tell you what's waiting out there?
+274 No? Then you'll find out the same way we did. Welcome to Stonard. If the smell bothers you, wait until it rains.
+* 130032 Gone in the Night
+= offer
+274 I'm losing soldiers at night. No bodies, no screams, nothing.
+1 It has to be the jaguars. They come right up to the fence when it's dark. Or it's those big spiders in the west, they'd wrap a warrior up and drag him off.
+25 Kill them, $n. Cut them open if you have to, and bring me proof.
+= objective
+Kill 12 Swamp Jaguars and 10 Sorrow Spinners in the Swamp of Sorrows, then return to Helgrum the Swift in Stonard.
+= progress
+6 Have you found anything? A buckle, a boot, anything?
+= reward
+6 Nothing? Not even a buckle?
+0 <Helgrum slams his fist on the table.>
+25 Then what is taking my soldiers? Go and get something to eat, $n. Karakul at the inn has been grumbling at me all week. Maybe he'll grumble at you instead.
+* 130033 Paid in Full
+= offer
+274 Helgrum has you killing cats? Bah! It isn't the cats.
+5 Soldiers never pay what they owe me. I have to beat it out of them. But every one of the missing came in here and paid, and the next morning he was gone. A dead orc doesn't do that!
+25 Helgrum won't listen to an innkeeper. Go and ask the others. Try the scouts at Splinterspear Junction, the explorer north of the Pool of Tears, and Tok'Kar on the coast.
+= objective
+Speak with a Stonard Scout at Splinterspear Junction, the Stonard Explorer north of the Pool of Tears, and Tok'Kar on the coast. Then return to Innkeeper Karakul in Stonard.
+= progress
+6 Well? Was I right?
+= reward
+11 Boots, packs and weapons. Ha! I knew it. They walked out of here on their own feet!
+274 Don't run to Helgrum yet. He'll want to know where they went, and you can't tell him.
+25 Talk to Dorgun. He's new, he came down from Ashenvale, and he keeps asking where you are.
+* 130034 A Soldier at Last
+= offer
+5 It's you! I waited for you at that camp, and then Kadrak threw me on a boat.
+274 You were never one of Morgash's, were you? You were working for the Warchief. You lied to me, and I should hit you for it. But if you hadn't, they'd never have made me a soldier.
+25 Look at this axe! It isn't for trees. They want the beach cleared, and I'm going. Come with me, and I'll show you that I can fight.
+= objective
+Kill 8 Silt Crawlers on the coast of the Swamp of Sorrows together with Dorgun, then speak with him.
+= progress
+274 We're not done yet. I can still hear them clicking.
+= reward
+5 Crabs! They finally give me an axe, and I fight crabs!
+0 <Dorgun laughs until he has to sit down.>
+1 You fight well, $n. The others here only sit around and wait for their watch to end. That's no life for an orc.
+274 There's something else, and I'd rather say it out here than in town.
+* 130035 The Man at Splinterspear
+= offer
+1 There's an orc out by Splinterspear Junction. He comes after dark. He asked me how the food is, and how long since I last held a weapon.
+5 Those are Morgash's words! So that's how they're leaving.
+25 His name is Hargul. Put on that insignia of yours and go to him. And keep my name out of it, he thinks I'm still making up my mind.
+= objective
+Wear the Lieutenant's Insignia and find Hargul in the tower at Splinterspear Junction, west of Stonard.
+= reward
+0 <Hargul takes a long look at the insignia.>
+6 One of Neeru's? I heard you were all dead.
+1 Good. I can use another pair of hands. It's a miserable place to stand around alone.
+* 130036 The Changed Watch
+= offer
+11 Relax, nobody ever comes out here. We take them west through Deadwind Pass and then up north, and there's food on the way. Good food! Half of them don't smile until they see the food.
+1 The scouts at the junction used to give me headaches, but we've got somebody in Stonard for that. He changes the watch, and for an hour there's nobody here but the frogs.
+25 This is the order for the next bunch. Look at the hour and burn it, and don't stand around with it in your hand like an idiot.
+= objective
+Bring the Changed Watch Order to Helgrum the Swift in Stonard.
+= progress
+6 What is it? Speak up.
+= reward
+0 <Helgrum reads the order, and then he reads it again.>
+5 That's my seal. That's my own damn seal!
+274 Nothing's been eating them. They're walking out of my gate, and somebody in my own house is holding it open for them! Ruag! Did you give this order?
+0 <Commander Ruag shakes his head without looking at it.>
+6 Stolen, he says. Stolen! We'll see about that. First I want to know who's going to be standing on that road tonight.
+* 130037 The West Road
+= offer
+1 The watch stays away tonight, just like it says on that order. Let them think it's all going as planned.
+25 I'd go myself, but I can't walk quietly when I'm this angry. So it has to be you. That Hargul is a dead orc, and I don't care how you do it.
+274 The others are mine, $n. I taught them how to hold a shield! Don't you lay a hand on them. Make them stand still and look at you and tell you why.
+= objective
+Slay Hargul on the road into Deadwind Pass and speak with the leader of the deserters. Then return to Helgrum the Swift in Stonard.
+= progress
+6 Did you find them?
+= reward
+5 Dorgun? Not Dorgun! He was the only one in this whole stinking town who still wanted to fight!
+0 <Helgrum turns away and leans on the table.>
+274 I had you out there killing cats, $n. Cats! And they were packing their things right behind my back.
+* 130038 No Blood, No Bodies
+= offer
+1 The Warchief has to know, and I won't have somebody make it sound nice for him. You were on that road, so you tell him.
+274 Tell him there weren't any murlocs. Tell him they'd had enough of this place and walked away, and Helgrum the Swift was too slow to notice.
+5 If he wants my head for it, he knows where I am. Until he comes to get it, Stonard is mine, and nobody else is leaving!
+= objective
+Speak with Thrall in Orgrimmar.
+= reward
+0 <Thrall listens to you without a word.>
+274 I had a company ready. I was going to march out and free them. Free them from what? They walked.
+1 Helgrum stays where he is. An orc who says that to my face is worth more to me than ten who tell me that all is well.
+25 If they went north from Deadwind Pass, somebody in Kargath has seen them. Go to Neeka Bloodscar, and keep the insignia, $n. We are not finished with it.
+* 2621
+= reward
+6 Thrall's Grasp? Why do you bring that up?
+0 <Commander Ruag looks toward the south.>
+274 They were the best we had. And they marched to their deaths because nobody told them not to.
+* 2622
+= offer
+6 The orders? What do you want with those?
+5 I sent them! The soldiers who carried them were ambushed by murlocs, and only Bengor lived, if you can call that living. Ask him, if you don't believe me.
+274 And then leave it alone, $n. You've stuck your nose into enough here. Somebody may bite it off.
+* 2623
+= reward
+0 <The spirit reads the orders.>
+274 "Turn back." They were ordering us to turn back.
+20 I did not wait, and my soldiers paid for it. You must help them, $n. I can do nothing for them now.
+1 The one who sent these did his duty. The fault was mine. Tell him that, if he still lives.
+* 130039 The Dispatch Commander
+= offer
+274 There was no thief, $n. Only two of us can use that seal, and I'm one of them.
+1 Ruag has fought beside me since before you could lift an axe. I want to be wrong about this. I'm not.
+25 You dug up those old orders of his, so he'll know that you mean it. Ask him to his face. If he reaches for his weapon, he's mine.
+= objective
+Confront Dispatch Commander Ruag in Stonard, then speak with Helgrum the Swift.
+= progress
+6 Have you asked him?
+= reward
+1 I heard it all.
+274 He'll stand before Thrall for this, and he'll walk there without chains. He's earned that much, and no more.
+25 You've got your way into that fortress now. Take it to Goretooth's people in Kargath. Lexlort will know what to do with it.
+* gossip3
+= 9800031
+5 You! <Dorgun grins from ear to ear.> They gave me an axe, $n, and nobody has asked me to cut anything down with it yet.
+= 9800032
+273 So it's you again. Good. If anybody was going to stand in this road, I wanted it to be you.
+= 9800033
+1 I did. And then I went back on watch. Do you know what we guard here? A bog, and behind it a dead gate that nobody comes through.
+274 I won't grow old in front of a gate. The Warchief gave me a saw, and then he gave me crabs. This other one wants warriors.
+= 9800034
+6 Then who is he? You don't know either.
+274 I'm going, $n. If you want to stop me, draw your weapon. I won't draw mine.
+= 9800035
+273 You're all right. Fight well.
+= 9800036
+0 <Dorgun looks at Hargul, and then at you. He doesn't lift a hand.>
+= 9800041
+274 Keep walking. I'm on watch.
+= 9800042
+1 Ruk had the bunk under mine. He sharpened his axe that evening and put on his good boots. I thought he had the watch.
+274 I haven't told Helgrum. I'm no snitch.
+= 9800043
+1 Watch where you put your feet. The dry spots move around at night.
+= 9800044
+1 My partner was gone when I came back from my round. So was his pack.
+274 A crocolisk doesn't take your pack. I know that. Now leave me alone.
+= 9800045
+5 They walked off. There, I've said it. They took their weapons, and they walked off in the night like thieves.
+274 I fought beside them, $n. If I ever find them, I'll break their jaws.
+= 9800051
+0 <Commander Ruag doesn't look up from his papers.>
+6 What is it now?
+= 9800052
+273 Yes.
+0 <Commander Ruag looks at Helgrum, not at you.>
+274 I'm done hiding it.
+= 9800053
+5 I sent a battalion to its death! The best we had, and they died in that wasteland for nothing.
+274 And what do I send the others to? To rot in a bog. So when one of them wanted to go where a warrior is still worth something, I opened the gate. I'd do it again.
+= 9800054
+6 He said that?
+0 <Commander Ruag is silent for a while.>
+25 Then take this. It's a marching order. Show it at Blackrock Stronghold, and they'll let you in as a recruit. Do with it what you must.

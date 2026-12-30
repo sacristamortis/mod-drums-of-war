@@ -1,0 +1,76 @@
+# The harpies, from the Barrens to Stonetalon. The rules are those of durotar.txt.
+* 1060
+= offer
+5 Look at that! <Darsok points at the sky.> I put Serena's head on that wagon so that they'd learn something, and now there are more of them than before!
+1 I'm sick of swatting them one by one. They come down from Stonetalon, so that's where I want to hit them!
+5 Take this to Witch Doctor Jin'Zil. His cave is in Malaka'jin, right where the road climbs into the mountains. I've put some of Serena's feathers in there. If there's something wrong with those birds, that old troll will smell it!
+= reward
+6 Ahh, from Darsok! So the last of the Bloodfeathers is dead, eh? Such happy news!
+5 And he sends me her feathers! Oh, how lovely! What shall we make of them? A little soup? A little curse?
+0 <Jin'Zil sniffs at a feather and sneezes.>
+6 Eh? What is this?
+* 130076 Ask the Feathers
+= offer
+5 Ash! Nasty black ash, way down deep between the quills! This pretty bird was hatched in a fire, $n!
+6 Now where do we have a big fire? Ohh, I know, I know! The Charred Vale! It burns and burns, it never goes out!
+5 Off you go to Sun Rock Retreat, high up in the mountains! Ask the tauren there, Maggran Earthbinder. And if you catch a live one, bring her to old Jin'Zil. I still have an empty cage!
+= objective
+Speak with Maggran Earthbinder at Sun Rock Retreat in the Stonetalon Mountains.
+= reward
+1 The troll speaks the truth, $c. That ash was once a great forest.
+25 I hear the land weeping down there. The Bloodfury nest among the dead trees, where nothing remains for them to eat. So they take wing to hunt wherever there is still life.
+1 You have found your harpies. But before they reach the Barrens, they come to us.
+* 6282
+= offer
+6 Do you hear that screeching? The Bloodfury are in the air again. They fell upon this camp at dawn, and they will return before nightfall!
+274 We came to Stonetalon to heal the land, $n. No wound can heal while vultures tear at it.
+25 Descend into the Charred Vale, to the west. Cull the harpies! Take no joy in it, but show them no mercy.
+= objective
+Slay 7 Bloodfury Harpies, 5 Bloodfury Ambushers, 7 Bloodfury Slayers and 7 Bloodfury Roguefeathers in the Charred Vale, then return to Maggran Earthbinder.
+= progress
+1 Their cries still echo through the vale.
+= reward
+1 Their cries have grown fewer. The Earthmother grants us a moment of rest.
+1 Yet the smoke is as thick as ever. A fire must die when it has nothing more to eat, $n. This one does not. I will ask the spirits why.
+* 130077 Against the Wind
+= offer
+5 I have spoken with the spirits of the air. They are in torment!
+274 The Bloodfury windcallers have bound them, $n. Day and night they are forced to breathe upon the embers, so that the vale never stops burning. No tauren can come near the nests through such a fire.
+5 This is an outrage against the elements! Slay the windcallers, slay the witches who call down the lightning! Set the spirits free!
+= objective
+Kill 10 Bloodfury Windcallers and 8 Bloodfury Storm Witches in the Charred Vale, then return to Maggran Earthbinder at Sun Rock Retreat.
+= progress
+1 The spirits still cry out.
+= reward
+0 <Maggran closes his eyes. A cool wind moves through the camp.>
+6 They are free. Do you feel it, $n? That is their thanks.
+1 The smoke is lifting from the western hills. For the first time, I can see where the matriarch has made her nest.
+* 6283
+= offer
+25 There, in the west. That is where she sits, Bloodfury Ripper, mother to every brood in the vale.
+1 She drives her daughters out to plunder as soon as they can fly. The Bloodfeathers were hers, $n. Your Barrens bleed because of her, just as we do.
+5 Go to the western hills and end her line! Bring me her remains, so that my people may see that she can die.
+= reward
+1 So ends the matriarch. I had thought that my anger would end with her.
+5 But look up, $n! They do not scatter. They are gathering! Another has already called them to her side.
+1 An orc has come to us from the Crossroads, Darsok Swiftdagger. He is eager for this hunt. Go to him.
+* 130078 The Last Nest
+= offer
+5 There you are! I've had it with waiting for the next flock, so I've come to get them at home!
+6 Do you hear that screaming? That's Sister Riven. She's got every last one of them up there with her. Good! Then I don't have to look for them!
+5 She won't come down for nothing, so we'll walk right into her nest and start chopping. Get your weapon out, $n! I'm not going back to the Crossroads until that sky is empty!
+= objective
+Kill Sister Riven in the Charred Vale together with Darsok Swiftdagger, then speak with Maggran Earthbinder at Sun Rock Retreat.
+= progress
+1 The sky is still dark with wings.
+= reward
+1 Silence. I had forgotten the sound of it.
+1 The fire will burn itself out now, $n, and the rain will wash the ash into the soil. One day there will be a forest here again. I will not live to see it, but the land has time.
+25 Speak with Tammra Windfield. She has seeds for the vale, and nothing stands in her way any longer.
+* gossip7
+= 9800121
+1 The Galak have not seen me yet. Give the word, $n, and we will go to them together.
+= 9800122
+25 From here I can see the Valley of Spears, $n. So many fires...
+= 9800123
+6 What are you doing out here? There's nothing down that path but ash and burned bones.

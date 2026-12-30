@@ -1,0 +1,181 @@
+# Desolace and Razorfen Downs, and what belongs to them in Orgrimmar and at Camp Taurajo. The rules are those of durotar.txt.
+* 1432
+= offer
+5 Every time one of those fools in Desolace kneels before a demon, some human sees it, and then the whole Alliance knows that the orcs have gone back to the Legion. I've had enough of it!
+25 If it were up to me, I'd send an army. The Warchief won't have it, so I'm sending you. Takata Steelblade is holding Ghost Walker Post for me, north of the Kodo Graveyard.
+1 He'll complain about the warlock I gave him. Let him complain. Those two have killed more demons out there than my army would have.
+= reward
+274 I asked Keldran for fifty warriors. He sends me one $c.
+1 Well, you found the way here alone and nothing has eaten you, which is more than I can say for the last one. Sharpen your weapon, $n. The demons here do not wait until you have rested.
+* 1433
+= offer
+274 Keldran sent me here to kill demons, and then he sent me a warlock to help me do it. I thought he was mocking me.
+1 But Maurin knows what those cultists in Thunder Axe Fortress will do before they know it themselves, so I leave the Burning Blade to him. I would rather fight something that looks me in the eye.
+25 Go to him, $n. If he offers you something to drink, do not drink it.
+= reward
+11 Takata told you not to drink with me, didn't he? He says that to everybody. But I've never seen the old brute sleep badly when I'm the one on watch.
+5 You want to know what I can't stand? Those fools up in Thunder Axe Fortress. I've had demons on a leash since before you could walk, and they've gone and put the leash around their own necks! They make every warlock in the Horde look like an idiot, and I want them dead for it.
+* 1435
+= offer
+274 Don't just kill them, $n, that's what their master is waiting for! Every one of those idiots has promised him his spirit, so whenever Takata cuts one down, the demon gets fed. Try explaining that to Takata.
+1 Take this gem along to Thunder Axe Fortress. When one of them is about to drop, hold it up to him, and it'll rip the spirit out of him before the demon gets a bite.
+25 Fill it up and bring it back. I've got some questions for whoever is in there.
+= progress
+1 Wait until they can hardly stand. If you do it too early, they'll just be angry.
+= reward
+11 Listen to them howl in there! They thought they'd get a throne on the other side, and now they're sitting in my pocket.
+25 I'll keep them awake tonight and see what they know. Takata has been asking for you, so go and find out what he wants, but come back here afterward. One of them is going to talk. One of them always does.
+* 1436
+= offer
+6 Do you hear that? Nothing. When I came here, they were beating their drums up there all night, and now they bar the gate as soon as it gets dark.
+25 Keldran should hear it from somebody who was there. Go to Orgrimmar and tell him that we still hold this place, and tell him that I could use more than one $c.
+274 Then come back, $n. A barred gate is no victory.
+= reward
+11 Ha! So now they're the ones hiding behind their walls! I'd have given a good axe to see that.
+25 More warriors, he says? He always says that. He's got you, and you're going straight back there. Neeru is still crawling around somewhere in that dust, and I want him found.
+* 1480
+= progress
+6 What is that stench? If that's dinner, you can keep it.
+= reward
+5 That's skin. Demon skin, and somebody has been writing on it!
+6 Lord Azrethoc... He says here that the whole Burning Blade in Desolace belongs to him, every last one of them. But they've been crawling around at the Legion's feet for years. Why would he need that in writing all of a sudden?
+273 Unless somebody else has been trying to take them away from him. Oh, I like this. Let me have a closer look at that demon.
+* 1484
+= offer
+6 Did you see the size of him? I've kept imps, I've kept a felhunter that ate my boots, but that thing doesn't fit on any leash I own.
+274 What he needs is a good length of steel through the belly, and that's not my kind of work. It's yours. Only don't go running off, because Takata commands here. If he hears that I sent you after a demon lord behind his back, he'll have my head for it.
+25 So go and tell him. And look like you want to do it, he likes that.
+= reward
+1 I saw it. Everybody in this camp saw it, and my sword has not been back in its sheath since.
+274 I have waited years for an enemy like this one, and now I have to stay here and guard a road! But if I walk away and this post burns, then it was my pride that burned it down.
+* 1488
+= offer
+1 Take him, then, before I change my mind.
+25 He is down in Mannoroc Coven, to the south. He keeps a warlock at his side, Jugkar Grim'rod, who will try to curse you while you are looking at his master. Kill that one too.
+5 If you know warriors who are looking for a good fight, bring them along. I would have come with you, $n. So you will come back and tell me all of it.
+= progress
+6 You are alive. Now tell me that he is not.
+= reward
+5 Both of them? <Takata strikes his fist against his chest.> I would have given my right arm to be there!
+25 They have lost their demon, and they are running around up there like plainstriders without a head. Neeru is all they have left. Maurin has not stopped talking about him since this morning, so go to him before he starts telling it to me again.
+* 130008 Among the Blade
+= offer
+5 I've been at those spirits all night, and all they can tell me is that Neeru is somewhere in Desolace. I could have guessed that myself!
+1 But one of them kept whining about an orc named Morgash, who struts around in Thunder Axe Fortress as if he owned it. If anybody knows where Neeru is hiding, it's him.
+25 They'd never let me through that gate, not with this face. You've still got the insignia, though. Walk in like you belong there, and whatever he tells you, keep your weapon where it is until you're out again.
+= objective
+Wear the Lieutenant's Insignia into Thunder Axe Fortress and speak with Morgash, then return to Maurin Bonesplitter at Ghost Walker Post.
+= progress
+6 You've still got your head. So, where is he?
+= reward
+5 Shadowbreak Ravine! Of course he'd crawl into the deepest hole he can find.
+0 <You tell Maurin what else Morgash said, and he grabs you by the arm.>
+6 The Warchief? Are you out of your mind, saying that out loud? If Takata hears it, he'll cut one of us down first and think about it afterward!
+274 I don't believe it. But I didn't believe it about Neeru either, so I want to see it with my own eyes. You're not ready for that ravine yet. Get stronger, $n, and keep your mouth shut until then.
+* 130009 Names in the Ledger
+= offer
+274 I can't get it out of my head, what Morgash told you. I've buried friends in this dust for Thrall! If he's been taking orcs from the Burning Blade all this time, then what did they die for?
+1 Neeru never did anything without writing it down, he was famous for it. His warlocks in Shadowbreak Ravine will have a book somewhere, with every orc in it they've ever sent east.
+25 They've probably torn it up by now and stuffed the pages into their robes. Get them out again, $n. I don't care how.
+= objective
+Collect 6 Torn Ledger Pages from the Burning Blade in Shadowbreak Ravine, then return to Maurin Bonesplitter at Ghost Walker Post.
+= progress
+5 Is that it? Give it here!
+= reward
+0 <Maurin holds the pages up to the light, one after the other.>
+5 Here's one from Orgrimmar. One from the Crossroads. The lumber camp in Ashenvale... I knew this one! They told me he'd been eaten by a bear!
+274 So he was stealing our own people, right under Thrall's nose. Or Thrall was holding the door for him.
+25 I can't keep this from Takata any longer. He's sharpening that sword already, so he must have heard me shouting. Go to him, $n.
+* 130010 The Master of the Blade
+= offer
+1 Maurin told me. He thought I would kill him for it.
+274 Neeru sat at the Warchief's fire and ate our meat, and when he got up, he went and sold our people. I do not want to hear why. He is good with words, so do not let him talk for long.
+25 He still takes you for one of his own. Walk up to him in Shadowbreak Ravine, kill him, and bring me whatever he carries. Somebody must have given him his orders.
+= objective
+Slay Neeru Fireblade in Shadowbreak Ravine and bring Neeru's Letter to Takata Steelblade at Ghost Walker Post.
+= progress
+6 Is he dead?
+= reward
+0 <Takata breaks the seal and reads it aloud.>
+1 "They fight well. Send me more. Your old masters cannot reach you if you do as I say. Soon there will be one Horde again."
+0 <He stops, and his hand goes to his sword.>
+274 It is signed "The Warchief".
+* 130016 The Warchief's Letter
+= offer
+274 I wore chains, $n, and Thrall was the one who broke them. I would follow him into the sea.
+1 And now I am holding this. I have read it until I could not see straight anymore, and it still says the same thing.
+25 Put it in his hand and watch his face. He has never been able to lie to me. If he tries it with you, you will see it, and then the ancestors help us all.
+= objective
+Bring Neeru's Letter to Thrall in Orgrimmar.
+= progress
+6 Is Neeru dead?
+= reward
+0 <Thrall reads the letter, and for a long time he says nothing.>
+274 This is not my hand.
+5 I knew what Neeru was. I let him sit in my city because I thought I was the clever one, and while I was watching him, he sent our people to somebody who calls himself Warchief. They must have walked past my own door!
+25 Tell nobody, $n, not even in this hall. Helgrum says that the swamp is eating his soldiers in Stonard, and I am no longer sure that it is the swamp. Rest, and then come back to me.
+* 130021 The New Allies
+= offer
+5 Dead quilboar! I was on the road by the Great Lift last night, and there they came, straight out of Razorfen Downs with half their faces gone. I swear I'd killed one of them before.
+274 So that's what the crone meant with her new allies. Somebody down there digs up every pig I put in the ground, and I'm not going to spend the rest of my life killing the same ones twice!
+25 I'm going in, $n. Come and find me inside if you've got the stomach for it. I'm not leaving until whoever does this is lying there with them.
+= objective
+Slay Amnennar the Coldbringer in Razorfen Downs together with Mankrik, then speak with him.
+= progress
+5 What are you looking at me for? He's still down there!
+= reward
+0 <Mankrik kicks the bones apart.>
+5 That's it? That's what the old crone sold her whole people to? A heap of bones!
+274 I always said I'd be happy when every quilboar was dead. And now I've walked through a whole hill full of dead ones, and they wouldn't even stay down for me.
+25 Let's get out of here, $n. I've got to talk to the pig.
+* 130022 Meat for Glutton
+= offer
+1 You hear it at night, when the fires are low. <snort> Feet on the road. Many feet, and nobody breathing. Mangletooth knows one of them. He laughed the loudest when the tribe left Mangletooth in this cage.
+274 Now he walks past with no eyes in his head. <snort> And when his legs fall off, Glutton will come and eat him. That is no way to go, not even for him.
+25 Put them to sleep, $r. And cut Glutton open, so that nobody else ends up in there.
+= objective
+Kill Glutton, 6 Withered Quilguards and 6 Withered Reavers in Razorfen Downs, then return to Mangletooth at Camp Taurajo.
+= progress
+274 <snort> Mangletooth still hears feet.
+= reward
+273 Mangletooth woke up last night because it was so quiet. <snort> Good.
+6 The widower was here, too. He stood there and stared at Mangletooth and didn't shout, not once. <snort> Is he ill?
+* 130023 The Fire That Never Goes Out
+= offer
+5 Put your hand on that forge. Go on! Stone cold. They promised me a wagon of wood from Ashenvale, and now I hear there's nobody left up there who'll cut it.
+1 I can't make blades out of promises. But the grunts keep talking about a skeleton in Razorfen Downs, Mordresh Fire Eye, who's been burning since the day they raised him and still hasn't burned down.
+25 You see what I'm thinking? Get me that eye of his, and they can keep their wagon!
+= objective
+Bring the Burning Eye of Mordresh from Razorfen Downs to Tatternack Steelforge at Camp Taurajo.
+= progress
+6 Well? Where's my fire?
+= reward
+0 <Tatternack shoves a bar of iron into the flame and jumps back with a curse.>
+5 It's cold! Look at that, the damn thing froze my iron solid! What kind of fire is that supposed to be?
+274 No, keep it away from me. Throw it down a hole, give it to a mage, I don't care. I'll go back to shouting for wood like everybody else.
+25 Here. I made this with the last honest fire I had.
+* 130024 In Rank and File
+= offer
+6 You remember how I like my quilboar? Stupid, and one at a time? I had one good week of that, and then the skeletons came.
+274 They walk up from Razorfen Downs in rows, with a captain in front, as if somebody was drilling them down there. My grunts shouted at them, threw rocks at them, one even showed them his backside. Nothing! They just keep walking.
+25 I need my guards awake, and for that they have to sleep. Go down there and break those rows up, $n, and don't you dare leave me that captain.
+= objective
+Kill a Splinterbone Captain, 10 Splinterbone Centurions and 8 Splinterbone Warriors in Razorfen Downs, then return to Grunt Logmar at Camp Taurajo.
+= progress
+274 I can still hear them rattling.
+= reward
+11 Ha! Listen to that. Snoring! Every one of my guards is asleep, and for once I'm not going to kick them.
+1 First pigs, then bones. Next it'll be kodos walking on two legs. If you see that, $n, don't tell me about it.
+* gossip2
+= 9800021
+6 What do you want?
+= 9800022
+5 $n! So they haven't got you yet. I had to run from Ashenvale. Somebody sold me out to Kadrak, and when I find him, I'll skin him.
+25 You're looking for Neeru? He's down in Shadowbreak Ravine, in the southeast. He took the best of us along and left the rest here with the demons.
+= 9800023
+273 More than ever, now that he can't go home. The Warchief takes everyone we can send him.
+= 9800024
+6 Who else? You didn't think Neeru was doing this for himself, did you?
+25 Go on, before the others start asking about you.
+= 9800025
+6 My lieutenant! I was beginning to think that you had forgotten me. What news do you bring from Orgrimmar?

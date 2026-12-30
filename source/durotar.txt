@@ -1,0 +1,148 @@
+# Texts of the first part, Durotar and Far Watch Post. One paragraph a line, with the gesture that goes with it in front (see build.py).
+# 0 no gesture. A line that begins with a star is a quest, "=" begins a window.
+* 794
+= offer
+1 The familiars were only pets, $n. Their master is deeper in that cave.
+274 He holds the Burning Blade Medallion. As long as he has it, he will call new familiars as fast as you can kill the old ones.
+25 The cave lies to the northeast. Go in, kill whoever stands in your way, and bring me the medallion.
+* 805
+= offer
+274 The Burning Blade is beaten in this valley, $n. But a cult like this never digs just one hole.
+1 Go to Sen'jin Village and find Master Gadrin. Ask him if they have reached the trolls, and warn him if they haven't.
+25 Take the road east out of the valley, then turn right at the fork.
+* 806
+= offer
+5 First the Valley, and now here! I won't have the Burning Blade nesting in Durotar.
+1 A goblin warlock named Fizzle Darkstorm has crawled into Thunder Ridge, to the northwest, and he's gathering cultists around him.
+25 Kill him, and bring me his claw so that I know he's dead.
+= reward
+11 Ha! One warlock less.
+274 But he didn't come up with this himself. They wear the same colors everywhere, and they all know what to do. Somebody is giving them orders, $n.
+* 827
+= offer
+1 The cultists in Skull Rock wear collars that burn into their flesh. They put them on of their own will, and it makes them stronger.
+25 I want to know where that strength comes from. Go in there, kill them, and bring me their collars.
+= reward
+6 You've got them? Good. Give them here.
+1 Let's see what's inside.
+* 828
+= offer
+5 There are more of them in Skull Rock, a cave right outside Orgrimmar. Under the Warchief's nose!
+25 Margoz has been watching that cave. He's a shaman, and he's camped to the northeast, between the coast and Drygulch Ravine. Talk to him first, so you know what you're walking into.
+1 And whatever he tells you, I want those cultists dead.
+= reward
+6 Orgnil sent you? He hits first and asks later, but he knows who can fight.
+274 I've watched them crawl in and out of that cave for long enough.
+* 829
+= progress
+6 Welcome, $c. What brings you to me?
+= reward
+6 Margoz sent you? A shaman who asks a warlock for help. He must be worried.
+1 Give me the collar. I want a closer look at it.
+* 832
+= progress
+1 You have the look of somebody with bad news.
+= reward
+0 <Neeru turns the eye over in his hand.>
+273 The voice spoke my name? Good. I hunt these people for the Warchief, and they have every reason to fear me.
+1 Leave the eye with me. I will find out who was speaking. There is no need to trouble the Warchief before I know more.
+* 809
+= offer
+273 As I feared. This collar belongs to the Burning Blade, and it draws its strength from the Demon Seed. It lies in the Barrens, on top of Dreadmist Peak.
+274 As long as the Seed is whole, the Burning Legion has a hand on every one of those cultists. I want it destroyed, $n, and soon.
+25 My assistant Ak'Zeloth is at Far Watch Post, just across the border. He knows how it can be done. If he asks why I'm in such a hurry, tell him that I have my reasons.
+= reward
+6 He wants it destroyed? Neeru said that?
+1 Strange. But he always has his reasons. I'll tell you how it's done.
+* 924
+= reward
+273 It's done. I felt it from here, and I won't be the only one who did. Somebody put that Seed there, $n, and they'll want to know who broke it.
+274 I have served Neeru for a long time, and I never thought he would ask for this. Here is your payment.
+25 Go and see Kargal Battlescar. He wants something done about that Peak, and he's too stubborn to ask a warlock.
+* 130001
+= offer
+6 You're the one who went up Dreadmist Peak? Then you've seen what's still sitting up there.
+274 I send recruits from here to the Crossroads, and some of them never arrive. Now my scout has seen young orcs on that Peak, wearing the colors of the Burning Blade. Nobody was holding them there.
+25 If that's the side they picked, they're not my recruits anymore. Clear them out, and bring me the recruitment letters they carry. I want to know if they're mine.
+= objective
+Kill 12 Burning Blade Bruisers and 8 Burning Blade Acolytes, and collect 5 Signed Recruitment Letters on Dreadmist Peak. Return to Kargal Battlescar at Far Watch Post.
+= progress
+6 Well? Were they mine or not?
+= reward
+0 <Kargal looks at the letters and spits on the ground.>
+274 Mine. All of them. I looked these pups over myself, and I'd have sworn they were sound.
+1 Nobody dragged them up there, $n. Somebody talked to them, and they liked what they heard better than what they got from us. That's bigger than my post.
+25 Go to Orgrimmar and tell Thrall what you saw. If he wants to shout at somebody, he knows where I stand.
+* 5726
+= offer
+1 The Burning Blade has been in this land since the day we came to it, $n. My soldiers kill them in one cave, and they turn up in the next. Somebody leads them, and he is closer to me than any cave.
+274 If I send my guards, he will hear of it before they are out of the gate. Nobody will look twice at you.
+25 Go to Skull Rock, east of the city. Some of the cultists there carry the insignia of a lieutenant. Bring me one, and tell nobody who asked for it.
+= progress
+6 Do you have the insignia, $n?
+= reward
+0 <Thrall closes his hand around the insignia.>
+273 Good. This will open a door that has been closed to me for years.
+1 What comes next is more dangerous than Skull Rock.
+* 5727
+= offer
+1 The one who leads the Burning Blade lives in this city. His name is Neeru Fireblade, and he believes that I trust him.
+274 If I kill him today, his masters will send another, and I will not know that one's name. As long as Neeru sits in the Cleft of Shadow, I know where to look.
+25 Show him the insignia and let him talk. I need to know whether he takes you for one of his own. Do not try to be clever with him, $n. He is better at it than you are.
+= progress
+6 Well, $n? Did he believe you?
+= reward
+273 Then he took you for one of them. Good.
+1 Bazzalan and Jergosh. So those are the two he would miss.
+* 5728
+= offer
+274 Neeru can replace a hundred cultists. He cannot so easily replace the two who lead them.
+25 Bazzalan and Jergosh are in Ragefire Chasm, below the Cleft of Shadow. Kill them both.
+1 Neeru must not learn that it was you. As far as he knows, you are his, and it must stay that way.
+= progress
+6 Are they dead?
+= reward
+273 I heard before you came in. Neeru has been shouting at his servants, and he never raises his voice.
+1 For once, he is the one who has to wonder what I know.
+* 5729
+= offer
+1 Neeru has lost his two best people, and he needs somebody to take their place. It will be you.
+25 Go back to him. Be angry about their deaths, but do not offer yourself. Let him believe that it is his own idea.
+= reward
+5 What is it now?! Can't I have one hour without...
+1 Ah, $n. I took you for somebody else.
+274 Bazzalan and Jergosh are dead. Some of Thrall's loyal little heroes walked into the chasm and cut them down, and I am the one who kept sending them in there. They were supposed to die. They usually do.
+* 5730
+= offer
+25 I need a new lieutenant, $n, and you are the one who is still alive. Don't look so worried, I mean it as a compliment.
+274 The Searing Blade had their chance and wasted it. I still have good people in the Barrens and in Ashenvale, and they can begin at once. There is better work for us there than whispering in a cave, and you will hear from me when I have a place for you in it.
+1 Until then, go on serving the Warchief as you always have. I'm told he likes you. See that it stays that way.
+= objective
+Speak to Thrall in Orgrimmar and tell him what you've learned.
+= reward
+1 His lieutenant. That is more than I hoped for.
+6 But Ashenvale? None of my scouts have seen the Burning Blade there. Either they missed it, or he is lying to his own people as well. I will find out.
+66 You have done enough for now, $n. Fight, grow stronger, and keep your eyes open. I will call on you again.
+* 5761
+= offer
+1 The Warchief has given me the task of ridding this city of demons, $n, and some of them are right beneath our feet. There is a cult in Ragefire Chasm that calls itself the Searing Blade.
+274 They kneel to a felguard named Taragaman the Hungerer. Without him, they won't last a week.
+25 Kill him and bring me his heart.
+= progress
+6 Is the beast dead? Careful with the heart if you have it. It can still burn you.
+= reward
+5 You really did it! I had begun to wonder.
+1 I will see that the heart is taken care of. There's no need to go to Thrall with this. I'll tell him myself.
+* neeru
+= 21272
+0 <Neeru looks at the insignia, then at you.>
+11 You? You brought me that collar and never said a word. I'm impressed. Then I can stop smiling.
+1 Thrall believes I sit here cleaning up the good name of warlocks for him. Let him believe it.
+= 21273
+274 Failed? Be careful who hears you say that. The Burning Blade belongs to the Shadow Council, like every other cult you've ever heard of.
+1 I lead the Blade, yes. But when the Council calls, I come running, just as you'll come running when I call you. I have done it for far too long.
+= 21274
+274 All but two of them. Bazzalan, the satyr, and the warlock Jergosh are worth keeping. The others think they will replace the Council one day.
+11 So I send Thrall's eager young heroes down into the chasm to fight them. Whoever dies, I'm better off for it, and the Warchief thanks me.
+= 21275
+273 You'll know when there is. I need people who do what I ask and don't talk about it afterward.

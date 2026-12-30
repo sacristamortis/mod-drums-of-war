@@ -1,0 +1,111 @@
+# Kargath and the Badlands. The rules are those of durotar.txt.
+* 782
+= offer
+5 Never pay an ogre in advance! I hired Tho'grun and his whole stinking band to help me get the Sign of the Earth, and as soon as we had it, he turned on us and ran off with it.
+274 Do you know who's locked up out there in Lethlor Ravine? Blacklash and Hematus. Deathwing's own brood, from the days when we were stupid enough to call dragons our friends. I wanted to put an end to those two, and now the key to their prison is hanging around an ogre's neck!
+25 He never stays in one place. He drags himself across the Badlands from one camp to the next, so you'll have to go looking for him. Bring me that Sign, $n, and leave him lying where he falls.
+= progress
+6 Is that fat thief still walking around with my Sign on him?
+= reward
+273 That's it. It still smells of him.
+274 You know what bothers me? Tho'grun never had an idea of his own in his life. Somebody must have offered him more than I did, and I'd like to know who around here has that much meat to give away.
+5 But first the dragons. We're going to let them out, $n. And then we're going to make them wish we hadn't.
+* 793
+= reward
+11 Dead? Both of them? Ha! I've had bad dreams about those two since the Second War!
+274 And do you know who's sitting in their brothers' laps these days? Blackrock orcs. I remember that bunch, $n. They couldn't agree on where to dig a latrine, and now they march in step with dragons flying over their heads.
+25 Somebody has beaten an army out of them. Goretooth won't sleep until he knows who, so go up to him in the tower. And don't say anything about sleep, he's touchy about it.
+* 130041 Safe Passage
+= offer
+274 Helgrum should stop whining. He's losing soldiers who couldn't find their own boots in the dark. I'm losing scouts!
+5 One of them was my best, so I went after him myself. He walked all the way west, to the pass where the Badlands end, right into a camp full of Dustbelcher ogres. I thought I was going to watch them eat him. And they stepped aside for him, $n! One of them waved!
+25 Those brutes have been throwing rocks at me for years. He showed them something, I saw his hand go up. Kill their lords and their mages and turn out their pockets, because I want to know what gets an orc a wave.
+= objective
+Collect 8 Marked Bones from the Dustbelcher Lords and Dustbelcher Ogre Mages at the western end of the Badlands, then return to Neeka Bloodscar in Kargath.
+= progress
+6 Well? What did he show them?
+= reward
+6 Bones? <Neeka turns one of them toward the light.> Somebody has scratched a mountain into it. That's Blackrock!
+274 So that's all it takes. You hold up a mountain, and an ogre leaves your head on your shoulders. I tried to teach one of them to hold a torch once, and he ate it. Who in the world can teach something like that to a whole camp?
+25 Goretooth is standing right over there, and he's pretending he didn't hear me. Show him that bone. If he tells you to get lost, stay where you are until he listens!
+* 130044 Two Loudmouths
+= offer
+6 A bone? Neeka sends you up here with a bone?
+274 Everybody who walks up this ramp wants something from me, but none of them has ever done a thing for this rock! Neeka screams about her coyotes until my ears bleed, and Gorn won't shut up about those damned dragons.
+25 Get those two off my back, then we'll talk about whatever you've got there!
+= objective
+Do what Neeka Bloodscar and Gorn want done at Kargath: Coyote Thieves for Neeka, and Broken Alliances for Gorn, both parts of it. Then return to Warlord Goretooth.
+= progress
+5 I can still hear them!
+= reward
+0 <Goretooth tilts his head and listens.>
+11 Do you hear that? Nothing! I'd forgotten what this place sounds like when nobody's whining.
+273 All right, you've earned it. Show me that bone.
+* 130045 Stonard's Seal
+= offer
+0 <Goretooth holds a marching order under your nose.>
+5 Greth brought me this. That's Stonard's seal on it! And I've had to listen to Helgrum whining about his murlocs all this time!
+25 Take it down there, $n. Throw it at his feet, then have a good look at his face. If he's surprised, he's a fool. If he isn't, I'm coming down there myself!
+= objective
+Bring the Marching Order to Helgrum the Swift in Stonard.
+= progress
+6 What do you want? I'm counting spears.
+= reward
+0 <Helgrum stares at the seal.>
+5 That's ours. Somebody has stolen it, or... No. I won't say that out loud until I'm sure!
+25 There's a dead soldier down where the swamp ends, right before the Blasted Lands. He's been mumbling about his orders for years, and Ruag turns gray whenever somebody mentions him. I always thought that was his business. Not anymore. Go and listen to him, $n!
+* 3822
+= reward
+0 <Thal'trak collapses.>
+18 We were going to move to the Hinterlands. Did she tell you? This was going to be her last mission.
+0 <Thal'trak sobs.>
+274 I don't want it, $N. Keep it, throw it away, I don't care! The ring means nothing to me now. Not without her...
+25 Now go, $n. Goretooth has been yelling for you.
+* 130042 Nobody Talks
+= offer
+25 Look down there. Do you see how busy they all get when I look over the railing? There's another empty bunk every few days, and nobody has ever heard a thing!
+274 They think I'll hang them if they talk. I just might. But I can't hang the whole outpost, and if this goes on, I'll be holding it alone by winter.
+1 You're no warlord, so they'll talk to you. Start with Initiate Amakkar and Razal'blade. Those two are always whispering, and I don't want you to let go of them until they do it out loud.
+= objective
+Speak with Initiate Amakkar and Razal'blade, who patrol around Kargath, then return to Warlord Goretooth.
+= progress
+6 Did they talk?
+= reward
+6 Meat? They're leaving me for meat?
+0 <Goretooth laughs, but not for long.>
+5 When I came here, Blackrock was a rabble that you could chase off before breakfast. Now it's got my own soldiers in it, and I can't even get a scout through the gate to see what they're doing in there!
+25 And what's this about Greth's wolves? I've been lying up here every night cursing those beasts, and it never came to me to ask what they were howling at. Go down and ask him, $n. If I go myself, he'll swallow his tongue.
+* 130043 The Man on the Hill
+= offer
+274 Don't stand so close to that one, she bites. She's Urgok's. She hasn't eaten right since he left, and I've tried everything.
+0 <Greth scratches the wolf behind the ear and doesn't look at you.>
+5 It's him, all right? He comes up on the hill beneath the tower at night and whistles for her, and then the whole stable goes mad. The guard down there must hear it, too, and he's never said a word. Neither have I. We came here together, Urgok and I. What was I supposed to do, call the warlord?
+25 Come up there with me, $n. I'm going to bring that idiot home, and if he won't come, then I don't want to be alone with him.
+= objective
+Go with Greth to the hill beneath the tower of Kargath and find Urgok. Then speak with Greth.
+= progress
+25 He's up there. Listen to her, she knows it, too.
+= reward
+0 <Greth kneels down and closes Urgok's eyes.>
+274 He could have stayed away. He had his meat and his new armor, and he kept coming back here for a wolf.
+5 This was in his belt. A marching order with his name on it, so that's how they get through that gate. It won't help you, they all know who Urgok is over there. But look at the seal, $n. That's Stonard's! Somebody down there is still writing these.
+25 I'll take it up to Goretooth, he should hear it from me. He'll send for you once he's done breaking things. Go and find Thal'trak until then, before he breaks somebody's jaw over that wife of his. I've got to sit with the wolf.
+* 3821
+= offer
+6 What are you staring at? If you've come to tell me that Sha'ni ran off to Blackrock like the others, then put your teeth somewhere safe first!
+5 She's my wife. She took her platoon into the Burning Steppes to see what those Firegut ogres are howling about, and not one of them has come back. Goretooth says I should forget her and mind my post. Forget her!
+25 I can't go after her, $n, or they'll say that I've run away, too. Go to Dreadmaul Rock and find her. And don't let her shout at you, she'll be angry that it took so long.
+= reward
+274 Thal'trak sent you? Then nobody has told him yet. My poor, stubborn Thal'trak.
+1 None of us ran. Tell him that before you tell him anything else. We stood here with our backs to the rock, and when I fell, there was nobody left standing beside me.
+* gossip4
+= 9800046
+274 Not now. We're on patrol.
+= 9800047
+6 Goretooth sent you? I knew he'd seen me looking at the road.
+5 Everybody here has been asked, all right? There's an army sitting in that mountain, orcs and trolls and ogres, and they get meat every day. Every day! Do you know what we had yesterday? Coyote. Ask me what we're having tomorrow.
+274 I didn't go. But I lay awake over it, and you can tell him that, too.
+= 9800048
+6 Amakkar's been talking, hasn't he? He can't keep his mouth shut even when there's food in it.
+5 Fine. You want to know something? Go down to the stable at night and listen to the wolves. They howl as if somebody was standing on their tails, and Greth sits there with his arms around his knees and tells everybody that it's the heat. The heat! In the middle of the night!
+274 I'm not saying anything against Greth. He's a good orc. But I've walked around this rock often enough to know that wolves don't howl at the heat.

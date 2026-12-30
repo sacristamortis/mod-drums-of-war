@@ -1,0 +1,16 @@
+# Numbers this module uses
+| What | From | To | In use now |
+|---|---|---|---|
+| Quests | 130000 | 139999 | 130001 to 130016, 130021 to 130024, 130031 to 130039, 130041 to 130045, 130051 to 130057, 130061, 130062, 130071 to 130078 |
+| Everything else | 9800000 | 9809999 | see below |
+
+| Kind | Numbers |
+|---|---|
+| `creature_template` | 9800001, 9800002, 9800010, 9800021 to 9800024, 9800030, 9800040 to 9800046, 9800050, 9800060 to 9800066, 9800068, 9800069, 9800071 to 9800077, 9800080 to 9800085, 9800091, 9800092, 9800101 to 9800119, 9800121 to 9800129, 9800131 to 9800141, 9800145 to 9800157, 9800161 to 9800165, 9800171 to 9800176 |
+| `creature` | 9800100, 9800201 to 9800230, 9800301 to 9800312, 9800401 to 9800434, 9800501 to 9800513, 9800601 to 9800610, 9800701 to 9800711, 9800721 to 9800724, 9800731 to 9800734, 9800801 to 9800807, 9800821 to 9800846 |
+| `npc_text` | 9800001 to 9800004, 9800011 to 9800016, 9800021 to 9800025, 9800031 to 9800036, 9800041 to 9800048, 9800051 to 9800054, 9800061 to 9800101, 9800111 to 9800123 |
+| `gossip_menu` | 9800011 to 9800014, 9800021 to 9800025, 9800031 to 9800035, 9800061, 9800111, 9800115, 9800117, 9800121 to 9800123 |
+
+Borrowed from the original game, where nothing uses them: the items 807, 3109, 3128, 3504, 3519, 3677, 3707, 5174, 6491, 6492, 6495, 6852 and 7135. No phase bits, no client tables, nothing in the client patch.
+
+Kept with each character, in `character_settings` under `mod-drums-of-war`: which scenes he has seen for good (0 to 7), whether the reputation of earlier quests has been paid (32), and which letters he has received (64 to 78).

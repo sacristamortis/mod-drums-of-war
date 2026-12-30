@@ -1,0 +1,173 @@
+# The Burning Steppes. The rules are those of durotar.txt.
+* 130051 A Recruit for Blackrock
+= offer
+6 What do you want? I've just lost another scout at that damned gate, so make it quick!
+0 <Lexlort snatches the marching order from you.>
+5 Where did you get this? My best trackers can't come within a bowshot of Blackrock Stronghold, but you turn up here with something that lets you stroll in through the front door!
+25 Then stroll in, $n. Wear that insignia, ask for Sergeant Burzul, and tell him that you've run away from Stonard. I want to know who's in charge over there. If they smell what you are, take as many of them with you as you can.
+= objective
+Wear the Lieutenant's Insignia and show the Marching Order to Sergeant Burzul at Blackrock Stronghold in the Burning Steppes.
+= progress
+6 Have you got orders, or are you just standing in my light?
+= reward
+6 Another one from Stonard? Is there anybody left down there who can stand up straight?
+0 <Burzul grabs your arm and squeezes it.>
+25 This one will do. I'm Burzul, and you'll do what I say until somebody kills one of us. Now get away from the gate, you're blocking the ogres. There's boar on the fire, if they've left you any.
+* 130052 Earning Your Bread
+= offer
+5 Which one of you was on watch last night? A Dark Iron spy climbs over my wall, walks through half the camp, and nobody notices him until he steps on an ogre!
+25 You, the new one! You've eaten my boar, so now you can work for it. They come crawling out of the Ruins of Thaurissan, over in the east, and I'm sick of looking for them under our bunks.
+1 Go over there and beat them so bloody that they stay at home. Then I'll believe that Stonard has sent me a warrior for once.
+= objective
+Slay 6 Thaurissan Spies, 6 Thaurissan Firewalkers and 4 Thaurissan Agents in the Ruins of Thaurissan, then return to Sergeant Burzul at Blackrock Stronghold.
+= progress
+25 Your weapon looks clean. Get back down there!
+= reward
+11 Is that all Dark Iron blood? Ha! Gor'tesh swore that you'd turn around halfway!
+0 <Burzul slaps you on the shoulder, hard enough to knock over a peon.>
+5 Keep that up, and you'll have a squad of your own soon. The last one from Stonard got his before he'd even found a bunk. He's over at the other fire, swearing at his axe. Dorgun! Look what your swamp has coughed up!
+* 130053 A Horde Worth Serving
+= offer
+6 You? Are you out of your mind? If Burzul finds out who you are, he'll feed us both to the ogres!
+274 Stop looking at the gate, I'm not going to call anybody. You let me go on that road, so I'll keep my mouth shut. But you still think that I ran off for a plate of meat. I can see it in your face!
+25 Come down to the ruins with me. My squad hunts war reavers there, big iron brutes that can flatten an ogre. Fight one of those, $n, then tell me again how nice it was in Stonard!
+= objective
+Destroy 10 War Reavers in the Burning Steppes together with Dorgun, then speak with him.
+= progress
+6 What are you standing around for? There are more of them!
+= reward
+11 Ha! Did you see that one fall over? The whole ground shook!
+274 And nobody is going to make me drag the scrap home afterward, either. They want me to fight up here, that's all they've ever wanted from me. You should stay, $n. They'd give you a company!
+0 <Dorgun looks at your face and snorts.>
+1 No. You're still Thrall's. I should have known, you stubborn kodo.
+* 130054 The Wrong Face
+= offer
+5 Keep your head down! Morgash is here. He's sitting up in the hall, bragging to the battlemasters that he'll know the dog who killed Neeru as soon as he sees him.
+274 The worst part is that he's right! One look at you across the fire, and they'll be scraping us both off the wall.
+25 Get up there and kill him before he comes down to eat. He's got the muster roll with him, if that's what you came for. Grab it, then run until you see Kargath! I can't help you once they start shouting.
+= objective
+Slay Morgash in the hall of Blackrock Stronghold and take the Blackrock Muster Roll from him. Then escape to Lexlort in Kargath.
+= progress
+1 You're alive. I'd already given your bed away.
+= reward
+0 <Lexlort unrolls the muster roll, swears, and keeps unrolling.>
+5 How long is this damned thing? Goretooth keeps telling us that it's a rabble over there! If they march, we won't hold this rock until noon!
+6 And which idiot has cut a hole in it? There's a whole legion missing here!
+25 Wait. That's Grark Lorkrub! Goretooth can have the rest of it, but that filthy traitor is mine!
+* 4122
+= offer
+5 Grark Lorkrub! That worm sold our patrols to Blackrock, and now he's got himself a nice warm seat in their fortress!
+274 The others at least ran off to fight. He's never lifted an axe for anybody, he just crawls to whoever feeds him better.
+25 You know your way around in there. Take these shackles, clap them on him, then drag him through the mountain into the Searing Gorge, where my people will take him off your hands. But don't kill him, $n. I'm going to do that.
+= reward
+6 You again? Burzul has the whole fortress looking for you!
+274 You've eaten with us, you've seen how strong we are, but you still run errands for that shaman in Orgrimmar? Can you not see the power we gain by joining the legion of Blackrock?
+* 4121
+= reward
+0 <Lexlort walks once around the prisoner and spits on his boots.>
+11 Look at you, Grark! You've got fat on our blood!
+25 Take him away, before I forget that I wanted him alive! And you, $n, take this. You've earned it. Then get over to Goretooth. He's been kicking the wall ever since he saw that muster roll.
+* 130055 The Muster Roll
+= offer
+0 <Goretooth slams his fist on the railing.>
+5 Half of these are mine! I taught them how to hold a line, and now they're going to hold it against me!
+6 Who do I have to kill for that? "By order of the Warchief", it says here, nothing else! The coward is hiding up in Blackrock Spire, where he thinks that I can't get at him.
+25 Thrall has to see this, so get it to Orgrimmar. Then come straight back, $n! I'm going to find out who that is, if I have to tear down the whole mountain!
+= objective
+Bring the Blackrock Muster Roll to Thrall in Orgrimmar.
+= progress
+6 What have you found, $n?
+= reward
+0 <Thrall reads for a long time. Then his finger stops.>
+274 This one stood guard at my own door.
+0 <Eitrigg looks over from the other side of the hall, and Thrall rolls up the list.>
+1 I gave them saws, $n, and swamps to stand in. He only had to offer them a fight. I will not make it that easy for him again.
+25 Return to Goretooth. I want to know who dares to call himself Warchief of my people.
+# What they say in the Stronghold, if one speaks to them. src/drums_steppes.cpp knows who says which
+* gossip5
+= 9800061
+25 You're from that swamp, aren't you? Then sit on the other side, where the wind doesn't come from you.
+= 9800062
+1 You small. You not eat much. You can stay.
+= 9800063
+11 Me grandfather would spit in me stew if he saw me sittin' here with orcs. But his stew never had any meat in it, so he can spit all he wants.
+= 9800064
+5 If you hear wings out there, don't stand around and gape like the last one did. Run! That thing doesn't care whose colors you're wearing.
+= 9800065
+0 Keep your hands off my fire! The last recruit wanted to dry his socks over it, and now he hasn't got any feet to put in them.
+= 9800066
+0 What? If you're looking for somebody to talk to, talk to the ogre.
+= 9800067
+0 <Dorgun stares at you. Then he quickly looks into the fire.>
+= 9800068
+0 You're from Stonard, too? Then what happened with those crabs? He gets angry every time I ask him!
+= 9800069
+0 Dorgun came back into those ruins for me, with half the Dark Iron army on his heels. So if you've got a problem with him, you've got one with me.
+= 9800070
+6 What are you looking at? I was in Kargath before this. You'd be on your third plate, too!
+= 9800071
+5 Stand up straight when you walk past here! That's the banner of the Horde. The real one!
+= 9800072
+0 We're going back into the ruins as soon as he's done with that axe. He's been sharpening it all morning. There won't be anything left of it!
+= 9800073
+0 They sent me down here to keep his squad alive. Nobody told me that they'd run at everything that moves!
+= 9800074
+274 Can't you see that I'm talking? Come back when you've killed something.
+= 9800075
+25 You're one of Burzul's, aren't you? Then what are you doing up here? The dwarves are down there!
+= 9800076
+11 Did you see that? Lorkrub hits like a gnome!
+= 9800077
+5 Out of my way, recruit, or you can hold the shield!
+= 9800078
+5 I've bet my best boots on this worm! Hit him already!
+= 9800079
+25 Tell this warlock that his imp owes me a helmet!
+= 9800080
+6 He left it lying on the floor. What did he think would happen?
+= 9800081
+25 See that slayer over there? He thinks that I don't know he's asleep. I want to see how long it takes until he falls over.
+= 9800082
+0 <The slayer snores.>
+5 I'm awake! I'm awake!
+= 9800083
+274 Move along, recruit. You're standing in our way.
+= 9800084
+274 Nobody goes up there unless they call him. How should I know what for? None of them has come back down to tell me!
+= 9800085
+5 Shut your mouth, or they'll call us next!
+= 9800086
+5 Watch your feet! Do you have any idea how long it takes to draw that circle?
+= 9800087
+25 Now it's crooked. If something comes out of there, it's yours.
+= 9800088
+1 The dragons up there are on our side, they say. I'd like somebody to tell that to the one outside!
+= 9800089
+6 Have you got orders to be here? No? Then get lost!
+= 9800090
+274 They called up another squad yesterday. I told them that I've got a bad leg.
+= 9800091
+11 So you're Burzul's new one? He'll take anything these days.
+= 9800092
+5 I don't care who sent you. Pick up a weapon or get off my yard!
+= 9800093
+274 I've been on my feet since sunrise, and that fat ogre hasn't stopped eating since then!
+= 9800094
+5 A spy has got in, they say. If I find him, I'll hang him from the gate by his own beard!
+= 9800095
+274 Don't come any closer. My voidwalker hasn't eaten today.
+= 9800096
+274 Keep it down, will you? Burzul hears better than he looks.
+= 9800097
+5 What are you still doing here? He's up in the hall, not in my soup!
+= 9800098
+274 To what? I'm a deserter. They'd hang me, or they'd give me another saw.
+= 9800099
+5 Burzul dragged me out of the ruins with a spear in my leg. What did Stonard ever do for me?
+274 Something's wrong higher up in the mountain, I know that. Some of us are called up there, and they don't come back down. But these here are my soldiers, and I don't leave them.
+= 9800100
+1 I know.
+0 <Dorgun holds out his hand.>
+274 Don't come up the mountain, $n.
+= 9800101
+25 If you've got time to talk, you've got time to kill something. Move!

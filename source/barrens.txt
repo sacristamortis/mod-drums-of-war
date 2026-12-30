@@ -1,0 +1,121 @@
+# The Barrens and Razorfen Kraul. The rules are those of durotar.txt.
+* 877
+= offer
+1 There are other oases in the Barrens, $n, and I believe that the same power stirs beneath them all. If we find a fissure there as well, then we will know what feeds these waters.
+274 I carry seeds that dried out long ago. No rain can wake them. We will lay them in the fissure, and let the Earthmother give her answer.
+25 This time I will walk with you. A druid cannot learn the ways of the land by standing at a crossroads. The Stagnant Oasis lies to the southeast. Come, young $c. The road is long.
+= objective
+Travel to the Stagnant Oasis with Tonga Runetotem and place the Dried Seeds in the Bubbling Fissure. Then speak with Tonga.
+= progress
+1 Patience, $n. First we lay the seeds in the fissure. Then we will speak.
+= reward
+273 You have seen it, too. What was dead lives again.
+274 It should gladden my heart, and yet it troubles me. The Earthmother gives life, and in time she takes it back. Whatever stirs beneath these waters only gives. That is not her way.
+* 880
+= offer
+6 If this water wakes a dead seed, then what does it wake in the beasts that drink from it?
+25 Hunt the oasis snapjaws, here and at the Lushwater Oasis, and bring me their shells. A shell remembers every season the animal has lived. And honor the spirits of those you kill, $n. They did not choose this water.
+2 I will return to the Crossroads and ask my ancestors for guidance. Walk with the Earthmother.
+* 899
+= offer
+274 Now I know what happened to her, and the ones who did it are still alive.
+5 I've stood here long enough. Thork says that my rage makes me careless. Then let him stay here and be careful!
+25 The Bristlebacks camp to the south, along the Gold Road. We're going there, you and I, and we'll kill them until I say it's enough.
+= objective
+Kill 30 Bristleback quilboar together with Mankrik, then speak with him.
+= progress
+274 We're not done.
+= reward
+0 <Mankrik wipes the blood off his sword.>
+274 That's enough for today. It won't be enough as long as one of them is still breathing.
+25 They keep one of these pigs in a cage at Camp Taurajo, and people stand around and listen to him. I'm going to have a look at that.
+66 You fight well, $n. Come and find me when there's more to kill.
+* 906
+= reward
+0 <Thork weighs the skull in his hand.>
+273 So this one was behind the raids. My scouts were hunting the wrong pig.
+274 He came out of Razorfen Kraul, and there are plenty more in there. Mankrik wanted to march on them long ago, and I sent him away.
+25 Find Mankrik and tell him that he can have his war.
+* 130011 The Road South
+= offer
+25 Everything that goes from here to Thousand Needles has to pass the Great Lift, and the quilboar know it. They come out of their thorns, hit the road and run back in.
+274 I've got enough guards for this camp, and none for the road. So you're going.
+1 The Razormane sit in the far south, on both sides of the road. Kill their seers and their warfrenzies. Without them, the rest won't dare to come out.
+= objective
+Kill 8 Razormane Seers and 8 Razormane Warfrenzies in the southern Barrens, then return to Grunt Logmar at Camp Taurajo.
+= progress
+6 Is the road clear?
+= reward
+273 Good. That'll hold until the Kraul spits out the next bunch.
+25 Somebody will have to go in there and end this. If that's you, $n, see me before you leave.
+* 130007 Into the Kraul
+= offer
+5 Thork said that? It took him long enough!
+274 Do you know what quilboar do when there's nobody around? They kill each other. It's the best thing about them! And now some old crone in Razorfen Kraul, Charlga Razorflank, has got them all sitting around one fire like a family. I'm not going to wait until they come up the road together.
+25 So we're going in there, and we're not coming out before she's dead. The Kraul lies far to the south, near the Great Lift. I'll be waiting for you inside.
+1 Talk to the pig before you go. He knows the place. If he lies to us, I'll come back and ask him myself.
+= objective
+Slay Charlga Razorflank in Razorfen Kraul together with Mankrik, then speak with him.
+= progress
+274 The crone is still breathing.
+= reward
+0 <Mankrik spits on the crone.>
+273 Good. Now they'll be at each other's throats again. And the pig told the truth. I didn't expect that.
+274 But you heard her. New allies! And those boars back there were dead, and they walked. That's not quilboar work. They have a second den to the east, Razorfen Downs. Get stronger, $n, and then we'll find out who's in there with them.
+11 I'm going back to Taurajo. I want to see the pig's face when I tell him.
+* 130012 The Voices of the Dead
+= offer
+273 So the widower wants the crone. <snort> Good. Mangletooth wants her, too.
+274 But she doesn't think for herself anymore. The Death's Head do that for her. They talk to the dead, <snort> and she believes every word. It was they who told my tribe to leave me here.
+1 Jargba speaks for them. Don't let him into your head, $r. And Thorncurse calls up the spirits of the great boars and makes them fight for him. Kill them both, <snort> and Mangletooth will sleep well in his cage.
+= objective
+Kill Death Speaker Jargba and Aggem Thorncurse in Razorfen Kraul, then return to Mangletooth at Camp Taurajo.
+= progress
+6 Do they still talk? <snort> Then why are you here?
+= reward
+11 Both of them? Ha! <snort> They always said that death was their friend.
+1 The widower came back with blood up to his elbows, and he was laughing. Mangletooth saw it! He hates me more than anyone in this camp, <snort> and he's the only one who stands close enough to talk to.
+* 130013 Agamaggan's Children
+= offer
+6 You know of Agamaggan? <snort> He was a god. Where his blood fell, the thorns grew, and that is where the Kraul stands.
+274 The great boars in there are his children. Agathelos was the strongest of them, but they gave him the god's own blood until he went mad. <snort> Others are dead, and they rot, and they still have to walk.
+1 My own people did that. Let them rest, $r. Not for the Horde, and not for the widower. Do it for Agamaggan.
+= objective
+Kill Agathelos the Raging and 3 Rotting Agam'ar in Razorfen Kraul, then return to Mangletooth at Camp Taurajo.
+= progress
+6 Do they rest?
+= reward
+273 Then it's over for them. <snort> An outsider had to do it, because no quilboar would.
+1 Mangletooth has nothing to give you in here but his blessing. You have that, <snort> as long as I live.
+* 130014 Quilboar Steel
+= offer
+5 Here, hit this with something. Harder! <Tatternack holds up a Razormane blade.> Not even a scratch. I've stood at a forge all my life, and some pig who can't count his own toes has got better iron than I do!
+274 There's a shaman in Razorfen Kraul, Roogug, and they say he talks to the rock until it spits the stuff out. Talks to it! And I'm sitting here haggling with goblins.
+25 I want that iron, $n. And a few of the blades they make down there, so I can see what they do with it. If Roogug doesn't like it, he can tell that to your weapon.
+= objective
+Bring Roogug's Iron and 6 Razorfen Blades from Razorfen Kraul to Tatternack Steelforge at Camp Taurajo.
+= progress
+6 Do you have the iron? I've got the forge hot.
+= reward
+0 <Tatternack puts one of the blades over his knee and tries to break it.>
+5 Damn! We have grunts who carry worse than this.
+25 But I can do better, now that I've seen how they do it. Take this, $c. It's their iron and my hammer, and I'd like to see a quilboar break it.
+* 130015 Shield Against Shield
+= offer
+274 Mankrik wants the crone. Fine. But an old crone doesn't drill soldiers.
+1 Overlord Ramtusk does. The quilboar out here run at you one after the other, and you cut them down one after the other. The ones in the Kraul stand shield against shield, and nobody runs.
+25 Kill Ramtusk, and kill the ones he's trained. I don't want to see that on the Gold Road.
+= objective
+Kill Overlord Ramtusk, 8 Razorfen Defenders and 8 Quilguard Champions in Razorfen Kraul, then return to Grunt Logmar at Camp Taurajo.
+= progress
+6 Well? Are they still standing?
+= reward
+11 Ha! Then they can go back to running at us.
+1 That's how I like my quilboar, $n. Stupid, and one at a time.
+* 5052
+= offer
+1 Along with the thorns, the blood affected <snort> other aspects of the earth: blood red stones mixed in with other minerals. The Bristleback dig up these shards and carry them as totems <snort> for strength in battle and as totems for their magics. <snort>
+274 I know the secrets of that magic.
+25 Bring Mangletooth the shards that they carry, $r, and he will wake what sleeps in them. <snort> Then Agamaggan's own hide will grow on you!
+= objective
+Bring 10 Blood Shards to Mangletooth at Camp Taurajo in the Barrens. In return he gives you one blessing of Agamaggan.

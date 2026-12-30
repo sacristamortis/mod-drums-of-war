@@ -1,0 +1,200 @@
+# The centaurs, from the Barrens through Thousand Needles into Desolace. The rules are those of durotar.txt.
+* 4021
+= reward
+11 Ha! That's his banner, all right! Let them come from Desolace, let them come from wherever they like, they'll all end up in the same dirt!
+6 Hold on. <Regthar wipes the blood off the cloth.> What's that supposed to be? I've burned more Kolkar banners than I can remember, but I've never seen that mark before!
+* 130071 Not a Kolkar Banner
+= offer
+5 Five hooves in a ring. Five! I've never seen the Kolkar paint more than one!
+274 Don't tell me that it's nothing. Something drove Krom'zar all the way from Desolace to die in front of my bunker, and I'll bet my axe that it's painted on this rag!
+5 I can't read it, so it goes to Thunder Bluff. Find Zangen Stonehoof, the tauren know these beasts better than anybody. Hurry up, $n! I want to know what's coming at me next!
+= objective
+Bring the Piece of Krom'zar's Banner to Zangen Stonehoof in Thunder Bluff.
+= progress
+6 Be welcome, young $c. What do you carry?
+= reward
+0 <Zangen lays his hand on the banner, then draws it back.>
+1 I had hoped to go to my ancestors without ever seeing this mark.
+1 Five khans were the first among the centaur. The earth shook beneath their herds, until brother turned against brother. We tauren live because of that quarrel, young $c.
+1 Now someone is calling the five together again. The Earthmother has sent you to me in good time.
+* 1195
+= offer
+274 The Galak keep a flame in Thousand Needles. It has burned since the days of the first khans, for it guards what they hold most sacred. No tauren has ever reached into it.
+25 Only water blessed by the moon can quiet such a fire. Seek the dryads near Raynewood Retreat in Ashenvale, for they carry phials that can hold it. Then find the moonwell near the western bank of the Falfarren River, south of the road.
+1 Take no more than you need, $n. That water is not ours.
+= reward
+1 Great is the power in this water. I can feel it through the phial.
+1 You have walked far for this, young $c, through a forest that does not love us. The ancestors have seen it.
+* 1196
+= offer
+1 Now the water must go south. Bring it to Rau Cliffrunner at Freewind Post, high above Thousand Needles. He has given his life to the riddle of the centaur.
+1 The Great Lift will carry you down from the Barrens. Speak with Brave Moonhorn before you descend, for he knows what stirs below.
+1 May the wind be at your back, young $c.
+= reward
+5 The water! I have waited many moons for this.
+6 The ring, upon a Kolkar banner? Then my eyes have not deceived me. Strangers from Desolace ride into Splithoof Crag, where the Galak would once have slain them on sight.
+1 Be patient, $n. The canyon belongs to the Galak, so the flame is still beyond our reach. Cliffwatcher Longhorn means to change that. Stand with him first.
+* 4542
+= offer
+5 Halt, $c! The road below is not safe. The Galak have been hunting since dawn, and they no longer fear the lift.
+6 I swore to hold this place, so I cannot carry the warning myself. Will you?
+25 Cliffwatcher Longhorn leads our people at Freewind Post, to the southeast. Give him this before another caravan leaves. Avoid the Grimtotem on your way, for their hearts have turned from us.
+= reward
+274 Your warning comes too late, $n. They fell upon my caravan this morning. No one was spared, not even the kodos.
+5 Tonight I will sing for the dead. Tomorrow the Galak will answer for them!
+1 If you carry water for Rau, bring it to him. Then return to me.
+* 4841
+= offer
+1 My people carried no weapons, $n. They were bringing grain to this post, and the Galak trampled them for sport.
+66 A tauren honors what he kills. These centaur honor nothing!
+25 Their camp lies in the canyon to the north. Strike down the scouts who found the caravan. Strike down the wranglers, the windchasers, all who rode with them! Let wrath guide your hand!
+= reward
+1 Then my people can rest.
+1 Yet something troubles me, $n. The Galak flee when their blood is spilled. It has always been so. Today they stood their ground, like warriors who fear someone more than they fear us.
+* 130072 The Rider
+= offer
+25 Look down there, where the dust rises. A single rider. Wherever he passes, the Galak put out their fires and take up their spears.
+274 He brings them their orders, I am certain of it. My braves cannot catch him, for he is swift, and he knows every stone of that canyon.
+5 You have hunted well for us. Now hunt him, $n! He runs to the northwest of here. I must see what he carries.
+= objective
+Take the Assassination Note from the Galak Messenger in Thousand Needles and bring it to Cliffwatcher Longhorn at Freewind Post.
+= progress
+6 Does he still run?
+= reward
+0 <Cliffwatcher reads the note aloud.>
+1 "Kanati Greycloud dies tonight. Then bring the Hoof to the Valley of Spears. The Khan has waited long enough."
+5 Kanati! He is a hunter, he has no quarrel with them!
+6 The Valley of Spears... That is Maraudine land, far away in Desolace. Since when do the Galak obey a Khan from there?
+* 4881
+= offer
+5 There is no time for questions. Kanati must be warned!
+25 His hunting camp stands at Whitereach Post, southwest of the Great Lift. He has nothing but a few tents around him.
+5 Run, $n! I have sung for enough of my people.
+= reward
+6 They come to kill me? Good! I was growing tired of prey that only runs away.
+5 I will show them how a tauren fights!
+* 4966
+= offer
+6 Do you feel the ground tremble? They are close, $c, and they are many.
+66 I am proud, but I am not blind. Stand beside me! If this is the day on which I meet my ancestors, then I will not go to them alone!
+= reward
+1 My ancestors must wait a while longer. I owe you my life, $n. A tauren does not forget such a debt.
+1 Go to Rau Cliffrunner. Riders pass my camp by night, on their way to Splithoof Crag. Whatever the Galak guard there, others have come to claim it.
+* 1197
+= offer
+6 They mean to take the Hoof away? Then we must act now!
+5 It is as old as the centaur themselves, $n. Upon it the five khans swore to ride as one. Whoever holds it may demand that oath again!
+25 Descend into Splithoof Hold, within Splithoof Crag to the north. Quench the flame with the water you brought, then seize the Cloven Hoof before the fire wakes. It will not sleep for long!
+= reward
+1 It is warm, like a living thing.
+0 <Rau brushes away the ash.>
+5 Five hooves in a ring! All my life I have dreamed of this, $n, yet now I am afraid to hold it.
+1 The Galak will come to take it back. Warn Cliffwatcher! I will keep the Hoof hidden.
+* 130073 Splithoof Crag
+= offer
+5 Hear their horns! Khan Zhurak is calling every Galak in the canyon. He will drown this post in blood to regain what you took from him!
+274 We have young ones here, and elders who can no longer run. I will not let the battle come to them. We will carry it to him!
+25 Kanati Greycloud has asked to fight at your side. He awaits you at the mouth of Splithoof Crag. Bring down Zhurak, $n, and may the ancestors guard you both.
+= objective
+Kill Khan Zhurak, 10 Galak Maulers, 10 Galak Marauders and 6 Galak Stormers in Splithoof Crag together with Kanati Greycloud. Then return to Cliffwatcher Longhorn.
+= progress
+1 I still hear the horns.
+= reward
+1 The horns are silent. This post will see another dawn because of you, $n.
+1 Hratha... So that is his name. He is the Khan of the Maraudine, the most feared of all the clans of Desolace. Zhurak was only the first to kneel before him.
+1 If all five kneel, no tauren will be safe, not even upon Thunder Bluff.
+* 5361
+= offer
+1 My brother Nataka keeps watch over Desolace from Ghost Walker Post. More than a year has passed since I last sent him word.
+1 Now a storm gathers at his door, and he does not know its name. Bring him this, $n. Tell him of Hratha.
+25 Follow the road through the Stonetalon Mountains. Beyond the Charred Vale, turn south into Desolace. It is a dead land. Trust nothing that moves there.
+= reward
+6 You bring word from my brother? Then sit with me, $c. Share my water.
+0 <Nataka reads, and his face darkens.>
+1 Each night I have heard hooves in the dark, Kolkar beside Maraudine. I prayed to the Earthmother that my ears deceived me.
+1 The Kolkar have already knelt. Felgur Twocuts is preparing to strike them. Lend him your strength.
+* 1365
+= offer
+5 Finally, somebody with a weapon! I've been sitting in this dust with a sharp axe, and nobody lets me use it!
+1 The Kolkar used to raid us. Fine, that's what they do. But now they're marching! In rows! Somebody is telling Dez'hepah what to do, and that mongrel listens!
+25 His village is northeast of here. Get in there and bring me his head! If he's got anything to say first, let him say it.
+= reward
+11 Ha! Not so loud now, are you, Dez'hepah?
+5 Another will carry the banner? He said that? Damn it! I've never seen a Kolkar die for anybody but himself!
+274 Don't sit down, $n. We're not done with them.
+* 1366
+= offer
+6 So they think they're an army now? Then let's bleed them like an army!
+5 Kolkar, Maraudine, I don't care what they've painted on their hides! Kill every centaur you meet out there, then cut off the ears. I'm going to nail them up where the whole damned desert can see them!
+1 Come back when the sack is full!
+= reward
+0 <Felgur lifts the sack and grins.>
+5 That's what I call a sack! Let them ride past that on the way to their precious Khan!
+25 I'd go on until there's nothing left out there with four legs. But Gurda says we need some of them alive. Bah! Get over there and listen to her, before I start on the Magram.
+* 1367
+= offer
+274 Blood alone will not end this, $n. For every rider who falls, Hratha calls another.
+5 Yet two clans have refused him. The Magram and the Gelkis would sooner die than ride together. Win one of them to our side, and the ring will never close!
+25 If you choose the Magram, slay the Gelkis, their enemies. When your deeds are known, seek Warug on the outskirts of the Magram Village, in the southeast. Come to him with strength. He respects nothing else.
+= reward
+5 The Gelkis cry when they hear your name, $N! They fear you!
+1 Hratha sent a rider. He told the Magram to kneel. We killed him!
+1 Maybe you are strong like the Magram. We will see...
+* 1368
+= offer
+1 The earth speaks to the Gelkis, as it speaks to our own shaman. I never thought that I would find a centaur who listens.
+274 Uthek the Wise will not kneel before Hratha. She may stand with us, $n, if you prove yourself to her. But know that you will make enemies of the Magram. You cannot walk both paths.
+25 Slay the Magram until the ground is wet with their blood. Then seek Uthek on the outskirts of the Gelkis Village, in the southwest.
+= reward
+1 The earth speaks to me. It says you have killed many Magram. This is good.
+5 Hratha speaks, too. He says the earth mother chose him. He is a liar! She chose nobody.
+1 If you are a friend of the Gelkis, then listen. I have more tasks for you.
+* 130074 The Fifth Clan
+= offer
+274 The desert has grown quiet, $n. No drums. No riders on the road. Even the beasts have left the waterholes.
+1 When I lay my ear to the ground, I hear them. They have gathered in the Valley of Spears, more than I have ever heard in one place.
+1 Hratha's scouts guard every path into that valley. Stalk them as you would stalk a wary beast. Then strike at those who carry his orders. I must know what he is waiting for.
+= objective
+Kill 8 Maraudine Scouts, 10 Maraudine Windchasers and 8 Maraudine Maulers in the Valley of Spears, then return to Nataka Longhorn at Ghost Walker Post.
+= progress
+6 Speak softly. What have you seen?
+= reward
+1 A great horn, high upon the bluff...
+1 Our elders speak of it. When it is sounded, all who descend from the five khans must answer.
+5 He could call them today, $n. But he waits, for he does not have the Hoof! My brother must come. I will send word to Freewind Post before the sun sets.
+* 130075 One Khan
+= offer
+1 My brother stands beside me again, $n. The Earthmother is kind, even on such a day.
+5 We cannot fight all the clans. But Hratha can be challenged! We will sound the horn ourselves and raise the Hoof before their eyes. Then he must come to take it from us, or no centaur will ever follow him.
+1 The horn is silent without its mouthpiece. Ask the clan that calls you friend where it can be found. Then join us upon the bluff.
+= objective
+Blow the Maraudine War Horn in the Valley of Spears and kill Khan Hratha together with Nataka and Cliffwatcher Longhorn. Then bring the Cloven Hoof to Cairne Bloodhoof in Thunder Bluff.
+= progress
+1 Be welcome in Thunder Bluff, $c. What do you bring me?
+= reward
+0 <Cairne takes the Cloven Hoof into both hands.>
+274 Many of my people lie in the dust because of the oath that was sworn upon this. I could break it here and now.
+2 But no. It shall rest in Thunder Bluff, under the eyes of our elders, where no khan will ever reach it. You have given us many peaceful nights, $n. The tauren will remember your name.
+1 There is an outcast among the centaur, a pariah in the south of Desolace. It is said that he dreams of peace between the clans. Seek him out, if your heart is open to it. I would know if such a thing can be.
+* 1371
+= offer
+1 Long ago, a little gnome came to Desolace.  He had horses and a cart, and the cart held strange things.  Funny things.  Things that burned different colors.  Things that moved and weren't alive.  I killed the little gnome, but before that... he made me laugh.
+1 I kept my favorite thing from his cart.  It was a human made of wood and it waved at me until I hit it and broke it.
+5 I want a new one. The goblins with the kodos have a metal thing that sells. Make it sell me a wooden human!
+* 1375
+= reward
+5 Khan Shaka is dead! I will put his head on a pike and laugh at it every morning!
+274 Now the Gelkis are weak. Hratha will take them! But he will not take the Magram!
+25 Go to the tauren Nataka, at your camp. Tell him it is time to fight!
+* 1373
+= offer
+1 The earth whispers many secrets to those who listen. One secret is a red crystal. It is called draenethyst, and it comes from a place where demons rule.
+5 The Magram found a shard of it. They do not know what it is. They think it is pretty, and their stormers fight over it!
+25 Bring me the shard, and it will make my magic strong.
+= objective
+Maintain your reputation with the Gelkis, take a Draenethyst Shard from the Magram Stormers and bring it to Uthek the Wise in the Gelkis Village.
+* 1374
+= reward
+1 Khan Jehn was strong, but he was stupid. He did not see that the earth is stronger.
+274 But I hear hooves in the earth. Many hooves! Hratha will not wait much longer.
+25 Go to the tauren Nataka, at your camp. Tell him what the earth says.
