@@ -38,6 +38,16 @@ As the third installment in the **Campaign mods series**, and having fought besi
 
 The **Horde Champions**, while mechanically simple, help a solo player through the more difficult content, while giving your long adventure through Azeroth, and the friends you made along the way, a fitting end.
 
+## Gameplay Advice
+
+New quests and original ones have been connected to create an immersive, story focused progression through the zones. As such, many original ways a quest could open has been changed. All content is playable, if you're stuck, make sure you've completed all the quests.
+
+For quest chains that continue later (due to level restriction), you will be notified via mail, who and where the chain picks up.
+
+PVP faction reputation has been changed as well: as a single-player experience is the focus of the mod, all PVP quests have been removed and faction reputation has been tied to zone completion (e.g. Warsong Outriders is gained via Ashenvale quests). Completing all the content in a zone grants you revered, exalted is reachable only through wearing the faction's tabard and killing mobs (grey enemies give no reputation). All PVP faction vendors have their items changed to require reputation and gold.
+
+Repeatable quests have been made a single-turn in. The reputation they gave has been re-calculated into their other quests, so you don't lose anything.
+
 
 ## Requirements
 - AzerothCore WotLK, master branch. Developed and tested at commit
